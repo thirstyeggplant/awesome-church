@@ -85,6 +85,7 @@ This list covers Christian traditions broadly: Catholic, Orthodox and Protestant
 - [FreeShow](https://freeshow.app) - A free, open-source presenter for lyrics and media.
 - [Quelea](https://quelea.org) - Open-source projection software for churches.
 - [OpenSong](https://opensong.org) - Free software for lyrics, chord charts and presentations.
+- [myPresenter](https://mypresenter.gkbj.org/) - Open-source software for showing lyrics, Bible verses, slides and video on several screens, for Windows and Mac.
 - [ProPresenter](https://renewedvision.com/propresenter/) - The commercial presenter many larger churches use.
 - [OBS Studio](https://obsproject.com) - Free software for streaming a service live.
 
